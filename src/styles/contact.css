@@ -127,3 +127,19 @@
         padding-inline: 1rem;
     }
 }
+
+/* MENSAGEM DE RETORNO */
+.contact-feedback {
+    text-align: center;
+    font-weight: var(--fw-bold);
+    margin-top: 0.8rem;
+    line-height: 1.5;
+}
+
+.contact-feedback.success {
+    color: #238636;
+}
+
+.contact-feedback.error {
+    color: #d93025;
+}

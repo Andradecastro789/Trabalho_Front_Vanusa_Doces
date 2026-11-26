@@ -1,6 +1,3 @@
-
-
-
 import { useEffect, useState } from "react";
 
 import Button from "../components/Button";
@@ -33,6 +30,7 @@ interface Plan {
 export default function Home() {
     const [showMobileMenu, setShowMobileMenu] = useState(false);
 
+
     const plans: Plan[] = [
         {
             name: "Essencial",
@@ -51,8 +49,7 @@ export default function Home() {
             description: "Ideal para compartilhar momentos especiais.",
             price: "R$ 89,90",
             period: "por pedido",
-            featured: true,
-            badge: "MAIS ESCOLHIDO",
+            featured: false,
             features: [
                 "Bolo de sua preferência",
                 "Docinhos variados",
@@ -65,7 +62,8 @@ export default function Home() {
             description: "Para comemorações e eventos especiais.",
             price: "Sob consulta",
             period: "por pedido",
-            featured: false,
+            featured: true,
+            badge: "MAIS ESCOLHIDO",
             features: [
                 "Bolos personalizados",
                 "Docinhos para festas",
@@ -74,6 +72,7 @@ export default function Home() {
             ]
         }
     ];
+
 
     const testimonials = [
         {
@@ -102,7 +101,7 @@ export default function Home() {
         }
     ];
 
-    // Bloqueia a rolagem quando o menu mobile está aberto
+    
     useEffect(() => {
         const html = document.querySelector("html");
 
@@ -117,7 +116,7 @@ export default function Home() {
         };
     }, [showMobileMenu]);
 
-    // Fecha o menu mobile
+   
     function closeMenu() {
         setShowMobileMenu(false);
     }
@@ -163,12 +162,12 @@ export default function Home() {
 
                     </nav>
 
-                    {/* MENU MOBILE */}
+                    
                     <div className="mobile-menu">
 
                         {!showMobileMenu ? (
 
-                            // BOTÃO ABRIR MENU
+                            
                             <button
                                 type="button"
                                 onClick={() => setShowMobileMenu(true)}
@@ -182,7 +181,7 @@ export default function Home() {
 
                         ) : (
 
-                            // CONTEÚDO DO MENU MOBILE
+                            
                             <div
                                 className="mobile-menu-content"
                                 id="mobile-navigation"
@@ -199,7 +198,7 @@ export default function Home() {
                                         <small>DOCES & SABORES</small>
                                     </a>
 
-                                    {/* BOTÃO FECHAR MENU */}
+                                    
                                     <button
                                         type="button"
                                         onClick={closeMenu}
@@ -277,7 +276,7 @@ export default function Home() {
                 </header>
             </div>
 
-            {/* HERO */}
+           
             <section id="hero">
 
                 <div className="hero-decoration">
@@ -316,7 +315,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* NOSSOS BOLOS */}
+         
             <section id="bolos" className="container bolos-section">
 
                 <div className="bolos-header">
@@ -378,7 +377,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* SOLUÇÕES */}
+           
             <section className="container" id="solution">
 
                 <div className="solution-showcase">
@@ -506,7 +505,7 @@ export default function Home() {
 
             </section>
 
-            {/* DEPOIMENTOS */}
+            
             <section id="testimonials">
 
                 <header>
@@ -565,7 +564,7 @@ export default function Home() {
 
             </section>
 
-            {/* PRODUTOS */}
+            
             <section id="pricing" className="container">
 
                 <header>
@@ -597,10 +596,10 @@ export default function Home() {
 
             </section>
 
-            {/* CONTATO */}
+            
             <Contact />
 
-            {/* RODAPÉ */}
+            
             <Footer />
 
         </>

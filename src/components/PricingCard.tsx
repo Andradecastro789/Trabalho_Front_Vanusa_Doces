@@ -1,3 +1,4 @@
+
 interface IPricingCardProps {
     name: string;
     description: string;
@@ -14,12 +15,11 @@ export default function PricingCard({
     price,
     period,
     features,
-    featured = false,
     badge
 }: IPricingCardProps) {
 
     return (
-        <article className={`pricing-card ${featured ? "premium" : ""}`}>
+        <article className="pricing-card">
 
             {badge && (
                 <span className="bonus">
@@ -34,6 +34,7 @@ export default function PricingCard({
 
             <div className="price">
                 <h2>{price}</h2>
+
                 {period && <p>{period}</p>}
             </div>
 

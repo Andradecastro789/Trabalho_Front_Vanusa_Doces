@@ -1,6 +1,44 @@
+
+import { useState, type FormEvent } from "react";
+import { sendContactEmail } from "../services/contactService";
 import "../styles/contact.css";
 
 export default function Contact() {
+    const [email, setEmail] = useState("");
+    const [motivo, setMotivo] = useState("");
+    const [enviando, setEnviando] = useState(false);
+    const [feedback, setFeedback] = useState("");
+    const [sucesso, setSucesso] = useState(false);
+
+    async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+        event.preventDefault();
+
+        setEnviando(true);
+        setFeedback("");
+        setSucesso(false);
+
+        try {
+            await sendContactEmail({
+                email,
+                message: motivo
+            });
+
+            setFeedback("Mensagem enviada com sucesso! Obrigado pelo contato.");
+            setSucesso(true);
+
+            setEmail("");
+            setMotivo("");
+        } catch (error) {
+            setFeedback(
+                error instanceof Error
+                    ? error.message
+                    : "Não foi possível enviar sua mensagem. Tente novamente."
+            );
+        } finally {
+            setEnviando(false);
+        }
+    }
+
     return (
         <section id="contact" className="contact-section">
             <div className="container">
@@ -18,7 +56,7 @@ export default function Contact() {
                     </span>
                 </header>
 
-                <form className="contact-form">
+                <form className="contact-form" onSubmit={handleSubmit}>
 
                     <label htmlFor="email">
                         Seu melhor e-mail
@@ -29,6 +67,8 @@ export default function Contact() {
                         id="email"
                         name="email"
                         placeholder="Digite seu melhor e-mail"
+                        value={email}
+                        onChange={(event) => setEmail(event.target.value)}
                         required
                     />
 
@@ -41,12 +81,24 @@ export default function Contact() {
                         name="motivo"
                         placeholder="Ex: Gostei muito do produto X. Poderia me enviar seu orçamento?"
                         rows={5}
+                        value={motivo}
+                        onChange={(event) => setMotivo(event.target.value)}
                         required
                     />
 
-                    <button type="submit">
-                        Enviar mensagem
+                    <button type="submit" disabled={enviando}>
+                        {enviando ? "Enviando..." : "Enviar mensagem"}
                     </button>
+
+                    {feedback && (
+                        <p
+                            className={`contact-feedback ${sucesso ? "success" : "error"}`}
+                            role="status"
+                            aria-live="polite"
+                        >
+                            {feedback}
+                        </p>
+                    )}
 
                 </form>
 

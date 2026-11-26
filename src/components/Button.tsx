@@ -1,4 +1,3 @@
-
 import "../styles/buttons.css";
 
 interface IButtonProps {

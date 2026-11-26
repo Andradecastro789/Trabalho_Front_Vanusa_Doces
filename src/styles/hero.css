@@ -1,5 +1,4 @@
 
-/* APRESENTAÇÃO - HERO */
 #hero {
     background: var(--light-gray);
     border-top: 0.125rem solid #f4dce5;
@@ -14,7 +13,6 @@
     padding: 3rem 1.5rem;
 }
 
-/* DECORAÇÃO PRINCIPAL */
 #hero .hero-decoration {
     position: absolute;
     right: 0;
@@ -26,7 +24,7 @@
     opacity: 0.35;
 }
 
-/* CÍRCULO DECORATIVO */
+
 #hero .hero-circle {
     position: absolute;
     top: 20%;
@@ -42,7 +40,7 @@
     font-size: 80px;
 }
 
-/* DECORAÇÃO MENOR */
+
 #hero .hero-decoration-small {
     position: absolute;
     bottom: 15%;
@@ -51,7 +49,7 @@
     color: var(--primary-color);
 }
 
-/* CONTEÚDO */
+
 #hero .content {
     position: relative;
     z-index: 2;
@@ -66,7 +64,7 @@
     gap: 1.5rem;
 }
 
-/* TÍTULO */
+
 #hero .content h1 {
     width: 100%;
     max-width: 700px;
@@ -76,7 +74,7 @@
     text-align: center;
 }
 
-/* TEXTO */
+
 #hero .content p {
     width: 100%;
     max-width: 600px;
@@ -87,7 +85,6 @@
     text-align: center;
 }
 
-/* BOTÕES CENTRALIZADOS */
 #hero .hero-buttons {
     display: flex !important;
     flex-direction: row !important;
@@ -101,14 +98,14 @@
     flex-wrap: nowrap;
 }
 
-/* NÃO DEIXAR OS BOTÕES OCUPAREM A LARGURA TODA */
+
 #hero .hero-buttons > * {
     flex: 0 0 auto !important;
     width: auto !important;
     margin: 0 !important;
 }
 
-/* LINKS E BOTÕES */
+
 #hero .hero-buttons a,
 #hero .hero-buttons button {
     display: inline-flex;
@@ -117,7 +114,7 @@
     white-space: nowrap;
 }
 
-/* MENU MOBILE */
+
 .mobile-menu {
     display: block;
     position: relative;
@@ -178,7 +175,7 @@
     color: var(--second-text-color);
 }
 
-/* DESKTOP */
+
 @media (width >= 1280px) {
     .header-wrapper header {
         min-height: 85px;
@@ -231,7 +228,7 @@
     }
 }
 
-/* CELULAR */
+
 @media (width < 768px) {
     #hero {
         height: auto;

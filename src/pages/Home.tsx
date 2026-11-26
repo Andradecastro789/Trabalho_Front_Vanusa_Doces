@@ -72,8 +72,6 @@ export default function Home() {
             ]
         }
     ];
-
-
     const testimonials = [
         {
             name: "Cliente 1",

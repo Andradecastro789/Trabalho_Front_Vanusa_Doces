@@ -1,7 +1,4 @@
 
-/* ========================================
-   HEADER
-======================================== */
 
 .header-wrapper {
     width: 100%;
@@ -16,7 +13,7 @@
     gap: 1.5rem;
 }
 
-/* LOGO */
+
 
 .logo {
     display: flex;
@@ -34,7 +31,7 @@
     letter-spacing: 0.05rem;
 }
 
-/* NAVEGAÇÃO */
+
 
 .header-nav {
     display: flex;
@@ -64,7 +61,7 @@
     color: var(--primary-color);
 }
 
-/* AÇÕES DO HEADER */
+
 
 .header-actions {
     display: none;
@@ -84,9 +81,7 @@
     color: var(--second-text-color);
 }
 
-/* ========================================
-   MENU MOBILE
-======================================== */
+
 
 .mobile-menu {
     display: block;
@@ -94,7 +89,7 @@
     z-index: 12;
 }
 
-/* BOTÕES DOS ÍCONES SVG */
+
 
 .mobile-menu .btn-wrapper {
     border: none;
@@ -108,7 +103,7 @@
     padding: 8px;
 }
 
-/* TAMANHO DOS ÍCONES */
+
 
 .mobile-menu .btn-wrapper img {
     width: 28px;
@@ -117,7 +112,7 @@
     display: block;
 }
 
-/* CONTEÚDO DO MENU */
+
 
 .mobile-menu-content {
     position: fixed;
@@ -138,7 +133,7 @@
     overflow-y: auto;
 }
 
-/* CABEÇALHO DO MENU MOBILE */
+
 
 .mobile-menu-header {
     display: flex;
@@ -149,7 +144,7 @@
     margin-bottom: 3rem;
 }
 
-/* LINKS DO MENU MOBILE */
+
 
 .mobile-menu-content ul {
     display: flex;
@@ -176,9 +171,7 @@
     color: var(--second-text-color);
 }
 
-/* ========================================
-   HERO
-======================================== */
+
 
 #hero {
     background: var(--light-gray);
@@ -198,7 +191,7 @@
     padding: 3rem 1.5rem;
 }
 
-/* DECORAÇÃO DO HERO */
+
 
 #hero .hero-decoration {
     position: absolute;
@@ -242,7 +235,6 @@
     color: var(--primary-color);
 }
 
-/* CONTEÚDO DO HERO */
 
 #hero .content {
     position: relative;
@@ -285,7 +277,6 @@
     text-align: center;
 }
 
-/* BOTÕES DO HERO */
 
 #hero .hero-buttons {
     display: flex;
@@ -310,9 +301,7 @@
     white-space: nowrap;
 }
 
-/* ========================================
-   TELAS GRANDES
-======================================== */
+
 
 @media (width >= 1280px) {
 
@@ -376,9 +365,7 @@
     }
 }
 
-/* ========================================
-   TABLETS E CELULARES
-======================================== */
+
 
 @media (width < 768px) {
 
